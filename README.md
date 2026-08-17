@@ -1,0 +1,1 @@
+# sum-of-each-elements-in-array-python-
